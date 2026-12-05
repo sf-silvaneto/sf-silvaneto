@@ -46,13 +46,6 @@
   <img src="https://img.shields.io/badge/Excel_/_Power_BI-217346?logo=microsoftexcel&logoColor=white" />
 </p>
 
-### 📊 Estatísticas
-
-<p>
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=sf-silvaneto&show_icons=true&hide_border=true&locale=pt-br" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sf-silvaneto&layout=compact&hide_border=true&locale=pt-br" />
-</p>
-
 ---
 
 <p align="center"><i>Aberto a oportunidades de estágio e vagas em suporte, implantação e operações em tecnologia/healthtech.</i></p>
