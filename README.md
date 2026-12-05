@@ -19,7 +19,7 @@ public class Silvestre {
     String local       = "Mossoró - RN 🇧🇷 (aberto a remoto)";
     String[] foco      = { "Automação de processos", "Inteligência Artificial", "Segurança" };
     String[] estudando = { "Python", "SQL", "APIs REST", "Integração com LLMs" };
-    String extra       = "Projeto de extensão em Robótica (Arduino / C++)";
+    String extra       = "Extensão em Robótica: sistema IoT com ESP8266 e C++ (artigo científico)";
     String objetivo    = "Resolver problemas reais com código e IA";
 }
 ```
